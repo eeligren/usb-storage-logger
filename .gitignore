@@ -1,0 +1,15 @@
+# Editor/OS artifacts
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# LibreOffice lock files
+.~lock.*#
+
+# Generated output files (tracked manually)
+# usb_storage_log.csv
+# usb_storage_log.xls
+
+usb_storage_log.*
